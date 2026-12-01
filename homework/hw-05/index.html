@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Список задач</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="app">
+        <section class="task-list">
+            <div class="task-list__header">
+                <h1 class="task-list__title">Список задач</h1>
+                <button type="button" class="task-list__add">Добавить</button>
+            </div>
+            <ul class="task-list__items"></ul>
+        </section>
+        <section class="task-card task-card--hidden">
+            <div class="task-card__title"></div>
+            <form action="" class="task-card__form">
+                <div class="task-card__description">
+                    <label class="task-card__label" for="task-title">Задача</label>
+                    <input class="task-card__input" id="task-title" type="text"
+                           name="title" placeholder="Что нужно сделать" required>
+                </div>
+                <div class="task-card__priority">
+                    <label class="task-card__priority-label">
+                        <input class="task-card__priority-input" type="checkbox" name="priority">
+                        Высокий приоритет
+                    </label>
+                </div>
+                <div class="task-card__actions">
+                    <button type="submit" class="task-card__submit"
+                            data-add-text="Создать" data-edit-text="Сохранить">Создать</button>
+                    <button type="reset" class="task-card__cancel">Отменить</button>
+                </div>
+            </form>
+        </section>
+    </main>
+</body>
+<script src="script.js"></script>
+</html>
